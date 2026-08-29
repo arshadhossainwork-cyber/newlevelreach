@@ -1,0 +1,13 @@
+# Reference material from another company - not ours to publish.
+# Contains Digital Picto's full site, their git history, a business context
+# PDF and a contact list spreadsheet.
+Digital Picto.zip
+.ref/
+
+# macOS
+.DS_Store
+._*
+
+# Python
+__pycache__/
+*.pyc
